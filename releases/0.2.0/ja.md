@@ -13,6 +13,7 @@ aPaper 0.2.0 はネイティブデスクトップ環境を刷新し、論文の�
 - **学術ラウンドテーブル**　進行役エージェントが複数の専門視点による多段階ディスカッションを統括し、必要に応じてディープ文献検索で外部根拠を補います。
 - **ディープ文献検索**　質問、ラウンドテーブル、ナレッジベースから複数の学術ソースを横断検索し、手元のライブラリにない関連研究を発見できます。
 - **LaTeX コンパイル内蔵リサーチワークベンチ**　LaTeX エディタ、リアルタイム PDF プレビュー、変更レビュー、内蔵コンパイラを備え、外部環境を構築せずに論文を執筆できます。
+- **Windows 10/11（x64・ARM64）ネイティブ対応**　macOS に加え、Intel/AMD（x64）および ARM64 向けのネイティブ Windows 版インストーラを提供します。
 - **macOS 既存ライブラリの自動移行（初回のみ）**　macOS 版 0.2.0 の初回起動時に `~/Documents/aPaper` に既存のライブラリが見つかった場合、論文・フォルダ・タグ・PDF 添付ファイルをバックグラウンドで一度だけ自動的に読み込みます。元のフォルダは変更・削除されません。
 
 ## 改善
@@ -28,7 +29,9 @@ aPaper 0.2.0 はネイティブデスクトップ環境を刷新し、論文の�
 
 ## ダウンロードとインストール
 
-macOS 14.6 以降の Apple シリコン搭載 Mac で [DMG をダウンロード](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg)し、開いて aPaper を「アプリケーション」にドラッグします。旧版から手動で更新する場合は aPaper を終了してから置き換えてください。`~/Documents/aPaper` に既存ライブラリがある場合、0.2.0 初回起動時に一度だけ自動移行されます。[インストールガイド](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)も参照してください。
+macOS 14.6 以降の Apple シリコン搭載 Mac で [macOS 用 DMG をダウンロード](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg)し、開いて aPaper を「アプリケーション」にドラッグします。旧版から手動で更新する場合は aPaper を終了してから置き換えてください。`~/Documents/aPaper` に既存ライブラリがある場合、0.2.0 初回起動時に一度だけ自動移行されます。
+
+Windows 10/11 では、一般的な Intel/AMD PC 向けに [Windows x64 インストーラ](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-x64-setup.exe)（[MSI](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-x64.msi)）、ARM64 PC 向けに [Windows ARM64 インストーラ](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-arm64-setup.exe)（[MSI](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-arm64.msi)）をダウンロードして実行してください。[インストールガイド](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)も参照してください。
 
 ## 変更履歴
 

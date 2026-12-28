@@ -13,6 +13,7 @@ aPaper 0.2.0 rebuilds the native desktop workspace from the ground up so reading
 - **Academic Roundtable.** Convene multi-role research panels where the host dynamically coordinates multiple rounds of discussion, cross-checks evidence with Deep Literature Search, and synthesizes findings.
 - **Deep Literature Search.** Launch multi-source academic searches directly from your questions, roundtable discussions, or knowledge notes to discover papers beyond your local library.
 - **Built-in LaTeX Research Workbench.** Edit manuscripts alongside live PDF preview, citation verification, change review, and an integrated TeX engine without external LaTeX setup.
+- **Native Windows 10/11 support (x64 & ARM64).** aPaper now ships natively for both standard Intel/AMD x64 PCs and Windows on Arm devices alongside macOS.
 - **One-time automatic library migration on macOS.** On first launch of aPaper 0.2.0 on macOS, if a previous library exists under `~/Documents/aPaper`, your papers, folders, tags, and PDF attachments are imported once silently in the background without modifying or deleting the original folder.
 
 ## Improvements
@@ -28,7 +29,9 @@ aPaper 0.2.0 rebuilds the native desktop workspace from the ground up so reading
 
 ## Download and installation
 
-On an Apple silicon Mac running macOS 14.6 or later, [download the DMG](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg), open it, and drag aPaper into Applications. To update manually from an earlier version, quit aPaper and replace the installed copy. Your existing library in `~/Documents/aPaper` (if present) will be imported automatically once on first launch of 0.2.0. See the [installation guide](https://github.com/YociLam/aPaper/blob/main/INSTALL.md).
+On an Apple silicon Mac running macOS 14.6 or later, [download the macOS DMG](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg), open it, and drag aPaper into Applications. To update manually from an earlier version, quit aPaper and replace the installed copy. Your existing library in `~/Documents/aPaper` (if present) will be imported automatically once on first launch of 0.2.0.
+
+On Windows 10 or Windows 11, download the [Windows x64 installer](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-x64-setup.exe) ([MSI](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-x64.msi)) for standard Intel/AMD PCs, or the [Windows ARM64 installer](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-arm64-setup.exe) ([MSI](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-arm64.msi)) for ARM64 PCs, then run the installer. See the [installation guide](https://github.com/YociLam/aPaper/blob/main/INSTALL.md).
 
 ## Full changelog
 

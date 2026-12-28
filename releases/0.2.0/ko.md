@@ -13,6 +13,7 @@ aPaper 0.2.0은 네이티브 데스크톱 워크스페이스를 전면 개편하
 - **학술 라운드테이블.** 진행 에이전트가 여러 전문가 역할의 다중 라운드 토론을 조율하고, 필요에 따라 심층 문헌 검색과 연동해 외부 근거를 보강합니다.
 - **심층 문헌 검색.** 질문, 라운드테이블, 지식 베이스에서 바로 다중 학술 소스를 검색해 로컬 라이브러리 밖의 관련 연구를 찾을 수 있습니다.
 - **LaTeX 컴파일 내장 연구 워크벤치.** 별도 LaTeX 환경 설치 없이 편집기, 실시간 PDF 미리보기, 변경 사항 검토와 내장 컴파일을 한곳에서 사용할 수 있습니다.
+- **Windows 10/11 (x64 및 ARM64) 네이티브 지원.** macOS와 함께 일반 Intel/AMD x64 PC 및 ARM64 PC용 네이티브 Windows 설치 프로그램을 제공합니다.
 - **macOS 기존 라이브러리 일회성 자동 마이그레이션.** macOS용 0.2.0을 처음 실행할 때 `~/Documents/aPaper`에 기존 라이브러리가 있으면 논문, 폴더, 태그 및 PDF 첨부 파일을 백그라운드에서 한 번 자동으로 가져오며 원본 폴더는 수정하거나 삭제하지 않습니다.
 
 ## 개선 사항
@@ -28,7 +29,9 @@ aPaper 0.2.0은 네이티브 데스크톱 워크스페이스를 전면 개편하
 
 ## 다운로드 및 설치
 
-macOS 14.6 이상을 사용하는 Apple Silicon Mac에서 [DMG를 다운로드](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg)하고 열어 aPaper를 응용 프로그램 폴더로 드래그하세요. 이전 버전에서 수동으로 업데이트하려면 aPaper를 종료한 뒤 기존 앱을 교체하세요. `~/Documents/aPaper`에 기존 라이브러리가 있으면 0.2.0 최초 실행 시 한 번 자동으로 가져옵니다. [설치 안내](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)를 참고하세요.
+macOS 14.6 이상을 사용하는 Apple Silicon Mac에서 [macOS용 DMG를 다운로드](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg)하고 열어 aPaper를 응용 프로그램 폴더로 드래그하세요. 이전 버전에서 수동으로 업데이트하려면 aPaper를 종료한 뒤 기존 앱을 교체하세요. `~/Documents/aPaper`에 기존 라이브러리가 있으면 0.2.0 최초 실행 시 한 번 자동으로 가져옵니다.
+
+Windows 10/11에서는 일반 Intel/AMD PC용 [Windows x64 설치 프로그램](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-x64-setup.exe)([MSI](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-x64.msi)) 또는 ARM64 PC용 [Windows ARM64 설치 프로그램](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-arm64-setup.exe)([MSI](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-arm64.msi))을 다운로드해 실행하세요. [설치 안내](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)를 참고하세요.
 
 ## 전체 변경 기록
 

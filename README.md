@@ -15,7 +15,7 @@
 <p align="center">
   <a href="RELEASES.md"><img src="https://img.shields.io/badge/version-0.2.0-2f6f62" alt="Version 0.2.0"></a>
   <img src="https://img.shields.io/badge/macOS-14.6%2B-16a085" alt="macOS 14.6 or later">
-  <img src="https://img.shields.io/badge/Windows-Coming%20Soon-orange" alt="Windows Coming Soon">
+  <img src="https://img.shields.io/badge/Windows-10%2F11%20(x64%20%7C%20ARM64)-16a085" alt="Windows 10/11 (x64 and ARM64)">
 </p>
 
 <p align="center"><strong>Official website: <a href="https://apaper.ai">apaper.ai</a></strong></p>
@@ -32,7 +32,7 @@ Bring your existing papers through PDF, folder, or one-time Zotero imports. Work
 
 ## Getting started
 
-aPaper runs on **Apple silicon Macs with macOS 14.6 or later**. Published installers and release notes are listed in [Releases](https://github.com/YociLam/aPaper/releases); see the [installation guide](INSTALL.md) for setup and download verification.
+aPaper runs on **Apple silicon Macs with macOS 14.6 or later** and **Windows 10/11 (x64 & ARM64)**. Published installers and release notes are listed in [Releases](https://github.com/YociLam/aPaper/releases); see the [installation guide](INSTALL.md) for setup and download verification.
 
 Begin with a paper or import your library. Configure a model service in Settings to use AI features. Relevant content is sent to that service when used; its pricing and data policies apply.
 
@@ -53,7 +53,7 @@ From the first paper you find to the manuscript you develop, aPaper connects the
 
 ## Feedback
 
-[Open an issue](https://github.com/YociLam/aPaper/issues) for bug reports and feature requests. For bugs, include the application version, macOS version, and steps to reproduce the problem.
+[Open an issue](https://github.com/YociLam/aPaper/issues) for bug reports and feature requests. For bugs, include the application version, operating system version, and steps to reproduce the problem.
 
 For private support, email [contact@apaper.ai](mailto:contact@apaper.ai). Report security issues privately using [SECURITY.md](SECURITY.md). Remove credentials and private research data before sharing logs.
 

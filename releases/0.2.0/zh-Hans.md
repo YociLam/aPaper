@@ -13,6 +13,7 @@ aPaper 0.2.0 全面重构了原生桌面工作空间，让文献阅读、检索�
 - **学术圆桌**　由主持智能体统筹多角色专家开展多轮研讨，根据目标推进或追加轮次，并可联动深度文献检索补充外部证据。
 - **深度文献检索**　在问答、学术圆桌与知识库中直接发起多源文献检索，从问题出发发现本地资料库之外的相关研究。
 - **内置 LaTeX 科研工作台**　集成 LaTeX 编辑器、实时 PDF 预览、改动审阅与内置编译引擎，开箱即可完成论文撰写与修改。
+- **全新原生支持 Windows 10/11（x64 与 ARM64）**　除 macOS 外，aPaper 现已正式推出原生 Windows 客户端，同时提供标准 Intel/AMD（x64）与 ARM64 安装包。
 - **macOS 旧库一次性自动迁移**　macOS 版 0.2.0 首次启动时，若检测到原先「文稿/aPaper」目录下的旧版文献库，将在后台静默、一次性自动导入文献、文件夹、标签与 PDF 附件，原目录不会被修改或删除。
 
 ## 体验改进
@@ -28,7 +29,9 @@ aPaper 0.2.0 全面重构了原生桌面工作空间，让文献阅读、检索�
 
 ## 下载与安装
 
-在搭载 Apple 芯片且运行 macOS 14.6 或更高版本的 Mac 上，[下载 DMG](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg)，打开后将 aPaper 拖入「应用程序」。从旧版本手动升级时，请先退出 aPaper 再替换已安装版本；若原先「文稿/aPaper」目录下有文献库，0.2.0 首次启动时会自动完成一次性导入。参见[安装指南](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)。
+在搭载 Apple 芯片且运行 macOS 14.6 或更高版本的 Mac 上，[下载 macOS DMG](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg)，打开后将 aPaper 拖入「应用程序」。从旧版本手动升级时，请先退出 aPaper 再替换已安装版本；若原先「文稿/aPaper」目录下有文献库，0.2.0 首次启动时会自动完成一次性导入。
+
+在 Windows 10/11 电脑上，普通 Intel/AMD 电脑请下载 [Windows x64 安装程序](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-x64-setup.exe)（[MSI](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-x64.msi)），ARM64 电脑请下载 [Windows ARM64 安装程序](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-arm64-setup.exe)（[MSI](https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper-0.2.0-b1011-windows-arm64.msi)），运行后按提示安装即可。参见[安装指南](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)。
 
 ## 完整更新日志
 

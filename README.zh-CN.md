@@ -15,7 +15,7 @@
 <p align="center">
   <a href="RELEASES.md"><img src="https://img.shields.io/badge/version-0.2.0-2f6f62" alt="版本 0.2.0"></a>
   <img src="https://img.shields.io/badge/macOS-14.6%2B-16a085" alt="macOS 14.6 或更高版本">
-  <img src="https://img.shields.io/badge/Windows-Coming%20Soon-orange" alt="Windows 即将推出">
+  <img src="https://img.shields.io/badge/Windows-10%2F11%20(x64%20%7C%20ARM64)-16a085" alt="Windows 10/11（x64 与 ARM64）">
 </p>
 
 <p align="center"><strong>官方网站：<a href="https://apaper.ai">apaper.ai</a></strong></p>
@@ -32,7 +32,7 @@
 
 ## 开始使用
 
-aPaper 支持 **Apple silicon Mac，要求 macOS 14.6 或更高版本**。已发布的安装包与更新说明见 [Releases](https://github.com/YociLam/aPaper/releases)，安装和下载校验方法见[安装说明](INSTALL.md)。
+aPaper 支持 **Apple 芯片 Mac（macOS 14.6 或更高版本）** 与 **Windows 10/11（x64 与 ARM64）**。已发布的安装包与更新说明见 [Releases](https://github.com/YociLam/aPaper/releases)，安装和下载校验方法见[安装说明](INSTALL.md)。
 
 从一篇论文开始，或导入已有资料库。在设置中配置模型服务后，即可使用 AI 功能。使用时会向该服务发送相关内容，费用与数据规则由服务商规定。
 
@@ -53,7 +53,7 @@ aPaper 是 AI 原生的研究工作空间：发现文献，理解脉络，沉淀
 
 ## 反馈
 
-问题反馈与功能建议请[提交 Issue](https://github.com/YociLam/aPaper/issues)。报告问题时，请附上应用版本、macOS 版本与复现步骤。
+问题反馈与功能建议请[提交 Issue](https://github.com/YociLam/aPaper/issues)。报告问题时，请附上应用版本、操作系统版本与复现步骤。
 
 私密支持请联系 [contact@apaper.ai](mailto:contact@apaper.ai)。安全问题请按 [SECURITY.md](SECURITY.md) 中的方式私下报告。分享日志前，请移除凭据和私人研究资料。
 

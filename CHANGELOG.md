@@ -2,6 +2,231 @@
 
 User-visible changes to the aPaper app. Unreleased entries are dated by integration; release headings use verified publication dates.
 
+## [0.2.0] - 2026-12-28
+
+### 2026-12-28
+
+#### Added
+
+- On macOS, aPaper 0.2.0 automatically copies readable papers from your previous Documents/aPaper library once, including their metadata, folders, tags, favorites and pins.
+- Join any two Knowledge notes with **Connect to…**, also across domains, and say how they relate. Both notes show the link. Remove any link where it is listed, and undo that if you change your mind.
+- The Primary Knowledge Base opens with the places where your domains meet. Its graph shows the whole notebook: every domain with its papers, the papers they share and the syntheses. Press a shared paper to compare what each domain says about it.
+- Type `[[` in a note to find notes of every domain, syntheses, papers and domains, and add `#` to point at a section. The link opens the note at that section.
+- A paper lists the notes that mention it: in the Library, beside the Reader and on the graph.
+- A synthesis can be withdrawn from the Primary Knowledge Base, with an undo.
+- Switch between multiple timelines per Knowledge domain directly from the Timeline title, or ask Knowledge Steward to create another timeline.
+- Zotero libraries can now be previewed and migrated on Windows. Long previews can be cancelled while their source files remain read-only.
+
+#### Changed
+
+- The Dogzee card in Settings › Models now says where your account stands: not linked, linked, in use by all agents, or signed out. If a Dogzee account is already linked on this computer, you can connect it there in one click.
+- The verification code sent to your email is entered in six separate boxes, when you create an account and when you reset your password. Paste the whole code or type it digit by digit. A wrong code turns the boxes red with a short shake, and typing starts over. A correct one joins the boxes into a green bar that says “Verified”.
+- Every password field, including those for Dogzee, shows a mark while Caps Lock is on, on macOS and Windows.
+- When you create a Dogzee account or reset its password, the password and its confirmation are now full-width fields, one below the other.
+- Voice input now defaults to System on macOS and Local on Windows. Local requires a downloaded model and keeps audio on your device. Auto uses an installed model first, then a configured transcription API or system speech where available.
+- Quick Cite for several papers or books now lists each one that lacks details for the chosen style and shows the fields to fill in. Complete them there, or remove an item from the citation without removing it from your Library. Copying and exporting unlock as soon as nothing required is missing.
+- The Headings, Text, Lists and Math menus on the Research Workbench toolbar no longer leave an empty column for a checkmark. Each command starts with its symbol.
+- Find and Replace in the Research Workbench is now a compact floating panel. Drag it by its top, like a window, anywhere over the editor or PDF, open the replacement in place, and switch case, whole-word and regular-expression matching inside the search field. It no longer pushes the text down.
+- The graph of a domain shows every paper with its themes, your notes and the key points of each paper, not only the notes, with minimum visible node sizes, non-overlapping organic branches, and a live zoom percentage control that resets to 100%. Press a paper to read what your notes say about it.
+- Click a year, era, or research-route heading on a Timeline to quietly focus its matching cards while dimming unrelated ones; click again, press Escape, or click empty space to clear focus. Use Reset View to restore card layout and refit the canvas. Scrolling pans the Timeline while Ctrl+scroll (or trackpad pinch) zooms, and zooming far out flattens cards uniformly.
+- A synthesis stays readable when a note it rests on changes. It says “Sources updated” until Knowledge Steward has reviewed it. Before, it disappeared.
+- A synthesis brings together at least two domains. With notes in only one domain, updating the Primary Knowledge Base starts no model.
+- Automatic updates of the Primary Knowledge Base, off by default, start a model only when something new connects your domains, and no longer after every edit. Correcting a word starts none.
+- Voice transcription API settings now share the same structured configuration sheet and model discovery flow as model providers.
+
+#### Fixed
+
+- Unlinking Dogzee now keeps your custom models and their reasoning effort. Only agents using Dogzee switch to a fallback.
+- Saving a paper from Daily Reading now looks up its metadata even from an open preview or a scanned PDF. aPaper uses the recommendation’s identifiers, title and authors to find published versions and fill in missing publication details.
+- Paper Insights now generate consistently in the current app language, offer one-click regeneration when an existing insight is in another language, avoid duplicate headings or icons in the 4-part brief, and align facet rows cleanly.
+- Stepping through search matches in the Research Workbench keeps each match in view instead of scrolling past it.
+- Restoring valid Reader tabs at launch now keeps a paper or book in front, including when no Reader session was saved or book details load later. Empty startup stays empty, stale tabs are discarded, and the full-screen Library opens when no valid tabs remain or after the last tab closes.
+- Renaming a note no longer breaks the links to it in other notes.
+- Checking a domain's links no longer reports notes of other domains as missing, so Knowledge Steward does not write them a second time.
+- Papers you have not opened yet can now be added to a Knowledge domain, by you or by Knowledge Steward. Before, each one was reported as unavailable until you had opened it in the Reader.
+- Fixed desktop startup and smoke crashes during workspace initialization.
+
+### 2026-12-27
+
+#### Added
+
+- Quick access companions are now available in the macOS menu bar (with magnetic file drop) and the Windows system tray.
+- Zotero migration now previews discovered libraries and collections first before importing, with continuous paper-by-paper progress.
+- Guided zero-cost milestone tours introduce inoDive (using a temporary sample paper when the Library is empty), Research Workbench, Daily Reading, and Knowledge.
+- Configure a standalone voice transcription API in General › inoDive settings independently of chat models.
+
+#### Changed
+
+- Renamed Multi-Agent Discussion to Academic Roundtable, with whole-second elapsed timers in headers and participant rows.
+- Browser Use setup now links to the Chrome Web Store companion listing while keeping a quiet manual-setup link when needed.
+- API key fields stay masked on open with an inside-field visibility toggle that resets on close or provider switch, and provider sheets use a single-row embedded layout.
+- Multi-platform Undo/Redo shortcuts adapt to macOS and Windows conventions across Reader and Workbench; the Workbench Edit / Split / Preview switcher stays centered over the middle pane.
+- The global Search Palette defaults to All with foreground-library priority, thinking effort `none` displays as None / 无 / 無, launch transitions dissolve smoothly into the workspace, and voice input appears only in inoDive and Agent composers.
+
+#### Fixed
+
+- Dogzee Top-Up now opens Alipay and WeChat Pay checkout pages in the same sheet so you can scan the payment QR code there, and Dogzee catalog/QR redemptions work natively.
+- Agent replies appear as words arrive, including after the agent uses a tool.
+- Clicking a citation in a reopened conversation now highlights the translation. Smart projection shows the corresponding page position while it looks for the translated passage and keeps that position if it cannot find a match.
+- Drag files into aPaper again to preview documents, import papers and books, add Markdown notes or attach files to a conversation. Library and Reader show when a file is unsupported or already inside the workspace.
+- GitHub and Google sign-in can now continue when an email matches an existing aPaper account. If authorization expires, aPaper asks you to sign in again.
+- Models connected through a local gateway on this computer now work in release builds. Conversation and Paper Insight errors explain which model settings to check.
+- Fixed macOS Keychain sign-in lockouts across app signatures, hardened document translator requests with vector-outlined OCR and empty-scan guards, and improved OneScholar metadata integration.
+
+### 2026-12-26
+
+#### Changed
+
+- Windows windows now adopt continuous rounded corners and preserve workspace sheets cleanly when maximized.
+- Timeline route headings follow live cards smoothly, and Daily Reading places its preview action next to Plan.
+
+#### Fixed
+
+- Research Workbench bundles its verified Windows LaTeX engine, and the browser extension helper supports native file dragging on Windows. The Windows taskbar icon now uses a full-size icon treatment.
+- Global Web search finds classic papers by title with all-time arXiv search, downloaded-pack matches, automatic settled typing and immediate Enter. inoDive Stop now ends its model run, repeated literature searches close with a clarification, and unfinished ino or active-agent composer drafts survive an inoDive restart.
+- Windows caption icons share a consistent size and stroke, including when Maximize switches to Restore.
+- In the full-screen Library, start multi-select from an item's context menu or with keyboard shortcuts. Selection actions show icons in compact layouts and labels together in wide layouts.
+- Library scans and model changes wait up to five seconds for a busy database. Shortcut recording errors now follow the app language.
+
+### 2026-12-25
+
+#### Added
+
+- Research Assistant runs scripts and programs in your project with the tools and environments you already have, on macOS and Windows. Long runs go on in the background, and the conversation continues by itself when they end.
+- It does the same on a server or cluster you reach with `ssh`, including jobs of a scheduler such as Slurm, and brings the results back into the project. aPaper uses your own ssh settings and stores no host, key or password.
+- Ask Research Assistant to continue later: at a time, on a schedule, or when a file such as your measurements appears in the project.
+- For a decision with real trade-offs, Research Assistant can arrange a discussion. Several roles, each with a model of its own if you like, answer at the same time, and it sums up where they agree and differ.
+- Papers from your Library, a literature search or your notes go straight into a project's `.bib` file with keys you can cite. Existing keys are kept, and details nothing confirms are marked.
+- A new Skill, Experiment Execution, carries an experiment through its rounds in any field. Experiment Design keeps the plan and the rounds in a notebook inside the project.
+- inoDive can scroll any page, list, sidebar or dialog for you, fill in fields, set sliders and lists, and move through menus with the arrow keys. Passwords, keys, account details and whatever confirms a deletion are always left to you.
+- A timeline can be read as chapters: every milestone with what happened, why it mattered, what it builds on and the papers behind it.
+- An empty Timeline shows which papers, years and notes the knowledge base already has, and prepares a request for Knowledge Steward with one click.
+- Stored timelines are listed in the Knowledge sidebar with their notes. You can rename, delete or have Steward revise them there.
+- When Steward has built a timeline, its receipt says what was stored and opens it.
+
+#### Changed
+
+- Research Assistant works on a long task for as long as it makes progress. A failed command, build or edit no longer ends its work; it reads the error and tries another way.
+- The project permissions for network access and destructive operations now also apply to the commands Research Assistant runs itself.
+- Commands in an isolated copy may use 8 GB of memory instead of 512 MB and run for 30 minutes instead of 10.
+- One research turn can read four times as much from your knowledge base and no longer loses access to it after 15 minutes.
+- inoDive knows how each view stands and how far it is scrolled, so it finds papers and settings that are further down.
+- Each of inoDive’s five teaching styles begins and ends a step in its own way. The marks of one step are cleared when the next begins, and figures, tables and equations are found by their number.
+- The timeline canvas is redrawn. Eras and research routes keep their names in view, turning points stand out, long quiet periods say how long they were, and lines between milestones no longer cross cards or lie on each other. Two arrows step through the eras one by one.
+- Steward plans a whole timeline at once, shows you its title, eras and routes, and stores it after one answer. You can approve with the button or in your own words.
+- Small corrections to a timeline, up to three milestones, are made without asking again.
+- Papers on a timeline stand at the year they were published.
+- The Primary Knowledge Base shows connections between bases in words, one row for each kind, and names the notes they join.
+
+#### Fixed
+
+- Reminders and scheduled continuations set in a Workbench conversation now start it at their time. Before, nothing happened.
+- Research Assistant can create a file in a folder that does not exist yet.
+- A project that was edited can be deleted from the Trash for good. Before, only untouched projects could.
+- The full-screen Books shelf scrolls when it holds more books than fit.
+- inoDive finds and marks passages that run over more than one line.
+- Calling inoDive while you write to an agent leaves the keyboard in the message box.
+- Asking Knowledge Steward for a timeline now creates one. Before, it asked for the same approval again, or stopped before anything was stored.
+- Long replies continue where a provider's time limit cut them off instead of failing.
+- Steward and the Primary Knowledge Base save notes and links that a model sent with small formatting mistakes, and name what is wrong when they can't.
+- Searching a knowledge base for several Chinese terms at once finds notes.
+- Notes that Steward files start the Primary Knowledge Base's own update when automatic updates are on.
+- Reading, saving and checking notes is faster in knowledge bases with many quoted papers.
+
+### 2026-12-24
+
+#### Added
+
+- Hold the inoDive microphone to speak and release to send, or tap for continuous listening. General settings now offer downloadable Whisper models and an Auto mode that uses a configured speech provider with offline fallback when a local model is installed.
+- Quick Cite previews, copies and exports one paper or a selection in seven formats. BibTeX and RIS files use distinct keys for each paper.
+- Paper Mentor and Research Assistant can read all seven citation formats at once and fill missing Library metadata. Existing details are preserved by default.
+- inoDive can change the open document’s zoom, layout and page position, open or close the side panels, and resize or move the aPaper window.
+- inoDive can compare up to four papers or books at once and look up your Knowledge notes, Daily Reading and Workbench projects while it helps you.
+
+#### Changed
+
+- PDF selections follow columns, highlights cover equations evenly, and copying, quoting or translating a passage rejoins words split across lines.
+- Asked to read a paper with you, inoDive looks over the whole paper first, suggests a route and starts where that reading begins instead of on the page that happens to be open.
+
+#### Fixed
+
+- Daily Reading now switches to today’s papers each new day, even when aPaper stays open overnight.
+- inoDive opens its island with an answer when work finishes.
+- inoDive opens papers in Papers and books in Books, and knows about every document you have open.
+
+### 2026-12-23
+
+#### Added
+
+- Research Insights now generate automatically for imported papers. You can prioritize a paper, pause or resume the queue, retry failed papers together, or turn off automatic generation in General settings.
+
+#### Fixed
+
+- Changes to your Library wait for background work to finish instead of failing with “Library unavailable”. Opening a paper no longer rewrites the whole Library file. If a change still can't be saved, its notice includes diagnostics you can copy.
+- Only the conversation in view can guide you with inoDive. Switching away stops its demonstration, and requests from ino’s own bar take priority.
+- Research conversations now run independently across sessions while keeping each session's turns serialized.
+- Saved Dogzee links no longer show an unsaved warning when a background account check fails. aPaper retries the check automatically.
+- You can retry a failed Paper Insight after automatic retries run out. Diagnostics now show the provider failure and request duration.
+- Primary Knowledge Base maintenance can continue after a DeepSeek tool call returns no reasoning text.
+- Knowledge Steward uses paper titles for citation links that would otherwise display a UUID or a shortened ID.
+
+### 2026-12-21
+
+#### Fixed
+
+- Library metadata lookups pause after five consecutive connection failures and resume when connectivity returns or you request another lookup. Papers from the same journal share verified rankings and a 48-hour refresh window.
+- On macOS, Library reads scanned and damaged PDF headers with on-device text recognition. Metadata fallback can repair broken Chinese and English text using the original page as evidence while preserving your edits.
+
+### 2026-12-19
+
+#### Fixed
+
+- Knowledge notes distinguish the Properties heading from group names and align the Add group button with the remove buttons below.
+- Sign-in stays available if a saved session becomes unreadable. Closing sign-in returns keyboard focus to the previous control. Dogzee keeps Retry available in Personal Center, the account menu and Models when it cannot read account details.
+
+### 2026-12-18
+
+#### Changed
+
+- Knowledge Steward can compare selected papers with existing notes, verify source passages and save related notes and links together in a single recoverable batch.
+- Paper Mentor, Knowledge Steward and Research Assistant can follow references and citing papers across research tasks and offer institutional browser searches when public results fall short.
+- Replace Knowledge's narrow search popover with a centered note palette for recent notes and instant full-text search, and simplify the New Tab launcher.
+- Sort empty-query Knowledge palette results by note update time across domains.
+- Group Knowledge Markdown and domain archive exports in one submenu. Export domain packages as `.apkb` while retaining imports of `.apaper-domain` backups.
+
+#### Fixed
+
+- Retry and Re-translate now resume interrupted TR2 document translations and reuse completed translations.
+- Knowledge Steward now reads paper passages before drafting literature notes, links unambiguous Library citations to their papers, and suggests valid IDs and folders after rejected edits. Conversations retry malformed model responses up to twice.
+- Wake now resumes a conversation waiting on a browser tab. Conversations retry a failed refresh after resuming, and Go to tab reports a disconnected browser extension accurately.
+- Stopping a conversation cancels its browser watches even after the assistant pauses for input. A watch now checks the exact destination and the original browser connection before continuing. Watch summaries omit private URL parameters.
+- Ordinary questions can offer five choices again.
+
+### 2026-12-13
+
+#### Added
+
+- Drag Markdown files into Knowledge domains or folders and move notes and nested folders within a domain. Copy a Library paper's absolute or workspace-relative path from its context menu.
+- Open a changed note directly from Steward review in the focused Knowledge column. Knowledge and Workbench reviews share a top-left close button and Escape shortcut.
+- Drag tabs to reorder open papers and Knowledge views, or move a Knowledge tab to another column. Press Escape to cancel.
+- Knowledge Steward can organize a domain from selected papers, a Library folder, imported files or a topic alone. Each question shows its task summary, and follow-ups keep the controls collapsed.
+
+#### Fixed
+
+- Steward keeps task summaries through reopen, edit and retry, and preserves the original scope during clarification. Folder changes now move nested notes and folders together and can be undone in one step.
+- Closing the Pulse panel while an action is retracting now brings it back from its current position without first drawing it farther into the capsule.
+
+### 2026-12-12
+
+#### Added
+
+- Knowledge 2.0 brings independent research notebooks into one workspace, with offline Markdown notes, linked evidence, property comparisons, and scoped multi-hop search. Earlier Knowledge records remain available from the Knowledge menu.
+- Direct Steward to maintain cross-domain syntheses in Primary. Source changes withdraw affected syntheses for review. The selected Knowledge scope also limits retrieval in Mentor, Workbench and Steward conversations.
+
+#### Fixed
+
+- Reconcile every directly linked metadata duplicate while preserving DOI conflict boundaries, retry automatically after active Mentor runs, remove idle saved conversations with settled duplicates, and keep multi-copy deletion atomic.
+
 ## [0.1.4] - 2026-11-25
 
 ### 2026-11-25
@@ -149,11 +374,3 @@ User-visible changes to the aPaper app. Unreleased entries are dated by integrat
 - Keep the pointer stable while moving over interactive nodes, citation links, web sources, and buttons in agent responses.
 - Render bold text consistently around adjacent Chinese punctuation in all three agents, including streamed responses and conversation history.
 - Show that the app is up to date after a successful update check finds no applicable release; continue to report network and metadata errors separately.
-
-## Public distribution documentation
-
-
-### Unreleased documentation changes
-
-- Introduce aPaper 0.1.0 through a complete product overview, with English release notes and linked Chinese, Japanese and Korean editions.
-- Standardize future release notes around new features, improvements and bug fixes.

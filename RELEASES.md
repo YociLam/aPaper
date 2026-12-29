@@ -6,7 +6,7 @@ Download the latest installer and read what is new in [GitHub Releases](https://
 
 Published on December 29, 2026.
 
-[Download Windows (x64)](https://github.com/YociLam/aPaper/releases/download/v0.2.1-b1012/aPaper-0.2.1-b1012-windows-x64-setup.exe) · [MSI (x64)](https://github.com/YociLam/aPaper/releases/download/v0.2.1-b1012/aPaper-0.2.1-b1012-windows-x64.msi) · [Installation guide](INSTALL.md) · [Full changelog](CHANGELOG.md)
+[Download macOS (Apple silicon)](https://github.com/YociLam/aPaper/releases/download/v0.2.1-b1012/aPaper.dmg) · [Download Windows (x64)](https://github.com/YociLam/aPaper/releases/download/v0.2.1-b1012/aPaper-0.2.1-b1012-windows-x64-setup.exe) · [Download Windows (ARM64)](https://github.com/YociLam/aPaper/releases/download/v0.2.1-b1012/aPaper-0.2.1-b1012-windows-arm64-setup.exe) · [Installation guide](INSTALL.md) · [Full changelog](CHANGELOG.md)
 
 [English](releases/0.2.1/en.md) · [简体中文](releases/0.2.1/zh-Hans.md) · [繁體中文](releases/0.2.1/zh-Hant.md) · [日本語](releases/0.2.1/ja.md) · [한국어](releases/0.2.1/ko.md)
 

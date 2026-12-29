@@ -2,6 +2,28 @@
 
 User-visible changes to the aPaper app. Unreleased entries are dated by integration; release headings use verified publication dates.
 
+## [Unreleased]
+
+## [0.2.1] - 2026-12-29
+
+### 2026-12-29
+
+#### Changed
+
+- When your email code is right, the six boxes now melt smoothly into one bar as it turns a fresher, brighter green.
+- When Paper Insights or translations stay unfinished, **Activity and notices** now says why. A cause that all papers share, such as an exhausted model quota, is shown once with what to do about it, and different causes are named paper by paper. If the model is the cause, **Model Settings** takes you straight to Settings › Models.
+- On Windows, the NSIS installer now lets you choose between installing for the current user or for all users (with UAC elevation for drives such as `D:\`) and matches your system language automatically.
+
+#### Fixed
+
+- During the Research Workbench guided tour, inoDive now creates or reuses the sample project automatically before the first step and continues seamlessly through Split view, Build, Research Assistant, and `/discuss` without interrupting the walkthrough.
+- An exhausted model quota is no longer reported as a busy service when the provider answers with HTTP 429. This also corrects the reason shown for papers that failed earlier.
+- Zhipu (including its Anthropic-compatible Coding Plan endpoint), Claude, and Gemini models no longer fail with `capability_mismatch` when a thinking level is selected, and capability errors now name the specific unsupported option.
+- Opening a second paper from the Library while a Reader tab is already open now stays on the newly opened paper instead of snapping back to the previous tab.
+- Importing PDFs and books now copies readable files from any external location — including OneDrive/cloud-synced folders, symbolic links, Windows junctions and `.lnk` shortcuts, Parallels/network UNC shares, mapped drives, and removable media — while accepting publisher PDFs with owner-only restrictions, tolerating transient Windows Defender scan locks during staging, and keeping Windows drag-and-drop and picker error reporting reliable.
+- Daily Reading, online PDF preview, and Deep Research downloads now retry transient Windows Defender file-lock conflicts on save and accept recoverable publisher PDFs downloaded through the browser companion.
+- On Windows, the main window now keeps rounded corners on Windows 10 too (with a fallback for older WebView2) and no longer enables the slow acrylic fallback during dragging; clicking the system tray icon now opens aPaper directly (with Quick Panel in the right-click menu), and password fields show a single reveal eye.
+
 ## [0.2.0] - 2026-12-28
 
 ### 2026-12-28

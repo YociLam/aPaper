@@ -2,6 +2,14 @@
 
 Download the latest installer and read what is new in [GitHub Releases](https://github.com/YociLam/aPaper/releases).
 
+## aPaper 0.2.2
+
+Published on December 30, 2026.
+
+[Download Windows (x64)](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-x64-setup.exe) · [Installation guide](INSTALL.md) · [Full changelog](CHANGELOG.md)
+
+[English](releases/0.2.2/en.md) · [简体中文](releases/0.2.2/zh-Hans.md) · [繁體中文](releases/0.2.2/zh-Hant.md) · [日本語](releases/0.2.2/ja.md) · [한국어](releases/0.2.2/ko.md)
+
 ## aPaper 0.2.1
 
 Published on December 29, 2026.

@@ -18,7 +18,7 @@ aPaper 0.2.2 では、Windows 10 / Windows 11 21H2 での PDF インポートお
 
 ## ダウンロードとインストール
 
-Windows 10 / Windows 11（x64）では、[Windows x64 インストーラー](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-x64-setup.exe)をダウンロードして実行してください。既存の 0.2.0 / 0.2.1 Windows x64 ユーザーはアプリ内からそのまま元のフォルダへ更新できます。Windows ARM64 および macOS 向け 0.2.2 パッケージもビルド完了次第、同じリリースへ追加されます。詳しくは[インストールガイド](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)をご覧ください。
+macOS 14.6 以降（Apple シリコン）では、[`aPaper.dmg`](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper.dmg) をダウンロードして **aPaper** を **アプリケーション** へドラッグしてください（既存の 0.2.0 / 0.2.1 ユーザーは軽量な差分パッチでアプリ内更新できます）。Windows 10 / Windows 11 では、[Windows x64 インストーラー](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-x64-setup.exe)または [Windows ARM64 インストーラー](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-arm64-setup.exe)を実行してください（既存の 0.2.0 / 0.2.1 Windows ユーザーも元のフォルダへアプリ内更新できます）。詳しくは[インストールガイド](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)をご覧ください。
 
 ## 変更履歴
 

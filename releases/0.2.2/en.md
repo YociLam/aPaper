@@ -18,7 +18,7 @@ aPaper 0.2.2 fixes the Windows 10 / Windows 11 21H2 PDF import and AI paper read
 
 ## Download and installation
 
-On Windows 10 or Windows 11 (x64), [download the Windows x64 installer](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-x64-setup.exe) and run it. Existing 0.2.0 and 0.2.1 Windows x64 users can also update directly in-app (and stay in their existing installation folder). Windows ARM64 and macOS 0.2.2 packages are published to this same release as their builds complete. See the [installation guide](https://github.com/YociLam/aPaper/blob/main/INSTALL.md).
+On macOS 14.6 or later (Apple silicon), [download `aPaper.dmg`](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper.dmg), open it, and drag **aPaper** to **Applications**; existing 0.2.0 and 0.2.1 macOS users can update directly in-app with a compact delta patch. On Windows 10 or Windows 11, download the installer for [Windows x64](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-x64-setup.exe) or [Windows ARM64](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-arm64-setup.exe) and run it (existing 0.2.0 and 0.2.1 Windows users can also update directly in-app in their original installation folder). See the [installation guide](https://github.com/YociLam/aPaper/blob/main/INSTALL.md).
 
 ## Full changelog
 

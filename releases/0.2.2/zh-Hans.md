@@ -18,7 +18,7 @@ aPaper 0.2.2 根治了 Windows 10 / Windows 11 21H2 文献导入与 AI 阅读失
 
 ## 下载与安装
 
-在 Windows 10 / Windows 11（x64）电脑上，[下载 Windows x64 安装包](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-x64-setup.exe)运行即可；已安装 0.2.0 / 0.2.1 的 Windows x64 用户也可直接在应用内检查更新，自动原地升级到原目录。Windows ARM64 与 macOS 0.2.2 安装包会在构建完成后陆续补充至同一发布页。参见[安装指南](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)。
+在 macOS 14.6 及以上（Apple silicon）电脑上，[下载 `aPaper.dmg`](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper.dmg) 打开后将 **aPaper** 拖入**应用程序**即可，已安装 0.2.0 / 0.2.1 的 macOS 用户可直接在应用内通过轻量差分包更新。在 Windows 10 / Windows 11 上，请按架构下载 [Windows x64 安装包](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-x64-setup.exe)或 [Windows ARM64 安装包](https://github.com/YociLam/aPaper/releases/download/v0.2.2-b1013/aPaper-0.2.2-b1013-windows-arm64-setup.exe)运行，已有 0.2.0 / 0.2.1 Windows 用户也可直接在应用内原地升级至原目录。参见[安装指南](https://github.com/YociLam/aPaper/blob/main/INSTALL.md)。
 
 ## 完整更新日志
 

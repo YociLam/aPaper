@@ -4,6 +4,21 @@ User-visible changes to the aPaper app. Unreleased entries are dated by integrat
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-30
+
+### 2026-12-30
+
+#### Changed
+
+- Enabled compact binary delta updates (`apaper-delta/v2`) across macOS Apple Silicon, Windows x64, and Windows ARM64 so existing 0.2.2 users update in-app with minimal downloads.
+- Added a subtle, semi-transparent right-arrow fill cue at the trailing edge of the inoDive placeholder prompt for natural one-click prompt filling.
+
+#### Fixed
+
+- Completed a full Research Workbench and Research Assistant liveness and fault-isolation overhaul: editor, LaTeX syntax, or disk errors no longer lock up the Workbench or block sending messages—turn preparation settles within bounded timeouts and passes structured diagnostics straight to Research Assistant to help fix issues. Added Windows transient antivirus/index/sync-lock backoff, per-record crash recovery isolation, poison-resilient Core locks, external project-rename reconnection, CRLF preservation in Knowledge notes, and component-level UI error boundaries.
+- Overhauled Windows all-drive and folder-permission compatibility across custom drives, restricted parent directories, OneDrive cloud placeholders, `.lnk` shortcuts, and locked files, with clear localized failure explanations, library-location recovery guidance, and Knowledge Base "Add to Library" parity.
+- Signing in or signing out of a Dogzee account no longer overwrites or resets non-Dogzee custom model configurations or reasoning-effort settings.
+
 ## [0.2.2] - 2026-12-30
 
 ### 2026-12-30

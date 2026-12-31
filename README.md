@@ -13,7 +13,7 @@
 <p align="center">Discover papers, understand ideas, connect knowledge, and create new research on what you already understand.</p>
 
 <p align="center">
-  <a href="RELEASES.md"><img src="https://img.shields.io/badge/version-0.2.3-2f6f62" alt="Version 0.2.3"></a>
+  <a href="RELEASES.md"><img src="https://img.shields.io/badge/version-0.2.4-2f6f62" alt="Version 0.2.4"></a>
   <img src="https://img.shields.io/badge/macOS-14.6%2B-16a085" alt="macOS 14.6 or later">
   <img src="https://img.shields.io/badge/Windows-10%2F11%20(x64%20%7C%20ARM64)-16a085" alt="Windows 10/11 (x64 and ARM64)">
 </p>

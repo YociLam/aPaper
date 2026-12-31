@@ -4,6 +4,26 @@ User-visible changes to the aPaper app. Unreleased entries are dated by integrat
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-31
+
+### 2026-12-31
+
+#### Added
+
+- Streamlined global inoDive floating island: reduced Settings to one calm range switch (`In aPaper only` / `Global companion`), anchored the floating island to the top center of the active focused display on macOS and Windows, and added macOS screen-recording permission guidance and Windows one-time in-app consent.
+- Added AI web-grounded Book Library metadata and introduction enrichment from opening pages and web search (silent and error-free when no AI model is configured).
+- Added a dedicated **Manual Setup** button in Settings › Configuration › Browser Use so users without store access can directly prepare and load the unpacked browser companion extension.
+
+#### Changed
+
+- Prioritized fast domestic mirrors for Workbench optional fonts and local Sherpa-ONNX ASR models, preserved upstream URLs with system proxy pass-through for LaTeX Tectonic preparation, and added automatic fallback to aPaper Cloud releases.
+- Automatically folds successful Research Workbench command runs, hides recovered retry failures from agent activity lists, and reserves red failed headers on collapsed activity rows strictly for complete failures.
+
+#### Fixed
+
+- Switched production PDF.js and the Workbench geometry worker to the legacy polyfilled bundle, constrained Vite build targets, and enabled WebAssembly decoders (`'wasm-unsafe-eval'`) in Tauri CSP (while continuing to block JS `'unsafe-eval'`), fixing blank pages (“This page could not be rendered.”) on Windows 10/11 WebView2 < 147 and macOS 14.6–15 as well as blank or dropped JBIG2 scanned pages and JPEG2000 figures.
+- Overhauled conversation context compaction reliability: lowered compaction reasoning effort with increased output headroom, bounded and split oversized historical tool units within the eight-batch budget, added transient retry and overflow backoff, expanded multilingual checkpoint heading normalization with one-shot format recovery, stopped already-answered transient tool results from pinning the retained tail, and preserved strictly smaller checkpoints under pressure.
+
 ## [0.2.3] - 2026-12-30
 
 ### 2026-12-30

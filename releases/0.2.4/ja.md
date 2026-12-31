@@ -2,11 +2,10 @@
 
 [English](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/en.md) · [简体中文](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/zh-Hans.md) · [繁體中文](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/zh-Hant.md) · [日本語](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/ja.md) · [한국어](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/ko.md)
 
-aPaper 0.2.4 は、Windows 10/11 WebView2 および macOS 14.6–15 における PDF 描画不具合を緊急修正し、会話コンテキスト圧縮の信頼性を全面強化、グローバル ino フローティングアイランドと権限案内、ランタイム依存の高速ミラーと aPaper Cloud フォールバック、図書ライブラリ・ワークベンチ・設定の改善をお届けします。
+aPaper 0.2.4 は、Windows 10/11 WebView2 および macOS 14.6–15 における PDF 描画不具合を緊急修正し、会話コンテキスト圧縮の信頼性を全面強化、ランタイム依存の高速ミラーと aPaper Cloud フォールバック、図書ライブラリ・ワークベンチ・設定の改善をお届けします。
 
 ## 新機能
 
-- **グローバル ino フローティングアイランドと権限フロー**　設定を 1 行のシンプルな切替に整理しました。グローバルモードでは macOS / Windows のアクティブディスプレイ上部中央に自然に配置され、macOS 画面収録権限と Windows 同意フローを備えています。
 - **Web 連携による図書ライブラリメタデータ補完**　AI 設定時に冒頭ページと Web 検索から正確な書誌情報と概要を補完し、未設定時は静かに動作します。
 - **設定画面にブラウザ拡張「手動セットアップ」を追加**　ストアへアクセスできない環境でも、設定 › 構成 › ブラウザ利用からローカル拡張を直接読み込めます。
 

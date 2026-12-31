@@ -2,11 +2,10 @@
 
 [English](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/en.md) · [简体中文](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/zh-Hans.md) · [繁體中文](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/zh-Hant.md) · [日本語](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/ja.md) · [한국어](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/ko.md)
 
-aPaper 0.2.4는 Windows 10/11 WebView2 및 macOS 14.6–15에서의 PDF 렌더링 오류를 긴급 수정하고, 대화 컨텍스트 압축 안정성을 전면 강화하며, 간결해진 글로벌 ino 플로팅 아일랜드와 권한 안내, 런타임 종속성 고속 미러 및 aPaper Cloud 폴백, 도서 라이브러리·워크벤치·설정 개선을 제공합니다.
+aPaper 0.2.4는 Windows 10/11 WebView2 및 macOS 14.6–15에서의 PDF 렌더링 오류를 긴급 수정하고, 대화 컨텍스트 압축 안정성을 전면 강화하며, 런타임 종속성 고속 미러 및 aPaper Cloud 폴백, 도서 라이브러리·워크벤치·설정 개선을 제공합니다.
 
 ## 새로운 기능
 
-- **글로벌 ino 플로팅 아일랜드 및 권한 흐름**　설정을 단일 스위치로 간소화했으며, 글로벌 모드에서 macOS와 Windows의 활성 디스플레이 상단 중앙에 자연스럽게 배치됩니다. macOS 화면 기록 권한 안내와 Windows 1회 동의 절차를 추가했습니다.
 - **웹 기반 도서 라이브러리 메타데이터 보강**　AI 모델이 설정된 경우 도서 앞부분과 웹 검색을 통해 정확한 소개와 메타데이터를 보강하며, 미설정 시 조용히 건너뜁니다.
 - **설정 화면에 브라우저 확장「수동 설정」추가**　스토어 접속이 어려운 환경에서도 설정 › 구성 › 브라우저 사용에서 로컬 확장 프로그램을 바로 불러올 수 있습니다.
 

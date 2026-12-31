@@ -2,11 +2,10 @@
 
 [English](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/en.md) · [简体中文](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/zh-Hans.md) · [繁體中文](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/zh-Hant.md) · [日本語](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/ja.md) · [한국어](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/ko.md)
 
-aPaper 0.2.4 紧急修复 Windows 10/11 与 macOS 14.6–15 下文献 PDF 无法绘制的问题，全面大修对话上下文压缩稳定性，上线全新精简版全局 ino 灵动岛与权限授权流程，为工作台字体、语音识别模型与 LaTeX 依赖接入国内镜像加速与 aPaper Cloud 保底机制，并进一步打磨图书库、工作台与设置体验。
+aPaper 0.2.4 紧急修复 Windows 10/11 与 macOS 14.6–15 下文献 PDF 无法绘制的问题，全面大修对话上下文压缩稳定性，为工作台字体、语音识别模型与 LaTeX 依赖接入国内镜像加速与 aPaper Cloud 保底机制，并进一步打磨图书库、工作台与设置体验。
 
 ## 新增功能
 
-- **全局 ino 灵动岛与隐私授权引导**　设置页收口为单行简洁的「仅 aPaper 内 / 全局陪伴」开关；开启全局陪伴后，ino 灵动岛自动贴合当前聚焦屏幕顶部居中显示（同时支持 macOS 与 Windows），并补齐 macOS 屏幕录制权限引导与 Windows 首次使用授权确认。
 - **图书库联网 AI 元数据与简介补全**　结合图书前几页正文与联网检索精准提取元数据与简介；未配置 AI 模型时保持静默无报错。
 - **设置页新增「手动添加扩展」入口**　在「设置 › 配置 › 浏览器使用」中新增快捷入口，方便无法访问浏览器应用商店的用户一键准备并加载本地浏览器扩展。
 

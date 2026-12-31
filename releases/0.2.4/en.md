@@ -2,11 +2,10 @@
 
 [English](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/en.md) · [简体中文](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/zh-Hans.md) · [繁體中文](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/zh-Hant.md) · [日本語](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/ja.md) · [한국어](https://github.com/YociLam/aPaper/blob/main/releases/0.2.4/ko.md)
 
-aPaper 0.2.4 delivers an urgent fix for PDF rendering on Windows 10/11 WebView2 and macOS 14.6–15, hardens conversation context compaction, introduces the streamlined global inoDive floating island and privacy consent flows, adds fast domestic mirrors and aPaper Cloud fallback for runtime dependencies, and refines Book Library, Research Workbench, and Settings.
+aPaper 0.2.4 delivers an urgent fix for PDF rendering on Windows 10/11 WebView2 and macOS 14.6–15, hardens conversation context compaction, adds fast domestic mirrors and aPaper Cloud fallback for runtime dependencies, and refines Book Library, Research Workbench, and Settings.
 
 ## New Features
 
-- **Global inoDive floating island & consent flows.** Streamlined Settings to a single calm range switch (`In aPaper only` / `Global companion`). In global mode, ino's floating island anchors cleanly to the top center of the active display on both macOS and Windows, paired with macOS screen-recording permission guidance and Windows one-time in-app consent.
 - **Web-grounded Book Library metadata.** Automatically enriches book introductions and metadata from opening pages and web search when an AI model is configured, staying silent and error-free when no AI model is bound.
 - **Manual browser extension setup in Settings.** Added a dedicated Manual Setup button in Settings › Configuration › Browser Use so users without store access can directly prepare and load the unpacked browser companion.
 

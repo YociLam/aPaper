@@ -10,7 +10,6 @@ User-visible changes to the aPaper app. Unreleased entries are dated by integrat
 
 #### Added
 
-- Streamlined global inoDive floating island: reduced Settings to one calm range switch (`In aPaper only` / `Global companion`), anchored the floating island to the top center of the active focused display on macOS and Windows, and added macOS screen-recording permission guidance and Windows one-time in-app consent.
 - Added AI web-grounded Book Library metadata and introduction enrichment from opening pages and web search (silent and error-free when no AI model is configured).
 - Added a dedicated **Manual Setup** button in Settings › Configuration › Browser Use so users without store access can directly prepare and load the unpacked browser companion extension.
 

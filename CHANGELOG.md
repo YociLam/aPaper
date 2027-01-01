@@ -4,6 +4,30 @@ User-visible changes to the aPaper app. Unreleased entries are dated by integrat
 
 ## [Unreleased]
 
+## [0.2.5] - 2027-01-01
+
+### 2027-01-01
+
+#### Added
+
+- Added a dedicated **Daily Reading** scope to Global Search (ahead of Web, included in All, and prioritized automatically when searching from Daily Reading), fixed space-separated arXiv ID lookup (`arXiv 2612.14667`), and upgraded Web search to PDF-first federated lookup combining cached Daily Reading packs with academic APIs.
+- Expanded verified in-app PDF download support to 40+ cross-disciplinary open-access publisher hosts (including multi-hop Springer Link and MDPI redirects) matching the latest Daily Reading catalog expansion, with refined large-catalog source filters.
+- Added **Settings › Network & Proxy** with live system proxy and macOS PAC awareness, OS root-certificate trust, automatic proxy-to-direct failover across updates, papers, and Workbench dependencies, and resumable `Range` update downloads.
+- Added an optional **Additional requirements** input at the bottom of the Knowledge Distillation card and an iterative card-revision loop (**Revise card**, composer messages, or queued **Guide** messages) across Knowledge, Discussion, and Confirmation cards.
+
+#### Changed
+
+- Newly built PDFs in Research Workbench now open immediately in the preview pane for both manual and Assistant-triggered builds.
+- Research Workbench LaTeX package and optional font downloads now display live progress bars and status notices in the top-left **Tasks & Notifications** indicator.
+- Aligned app-wide and Research Workbench context menus with Library semantic icon parity and removed redundant portal wrappers.
+- Synchronized bundled managed model-group defaults with the latest cloud configuration.
+
+#### Fixed
+
+- Fixed repeated-invocation tool and discussion failures in the same session and eliminated empty "Waiting for your answer" stalls after silent continuation failures.
+- Fixed mid-run guidance carrying files, Skills, or longer text returning a false "Agent is busy" error; guidance now continues seamlessly at the next safe step.
+- Fixed in-app update and dependency downloads failing under active local proxies or VPNs.
+
 ## [0.2.4] - 2026-12-31
 
 ### 2026-12-31
